@@ -12,6 +12,12 @@ The six legacy issues below are retained as historical mathematical/proof intake
 
 Full operational specification: [HsH Factory Floor Geometry-First Admission Gate](https://github.com/Satobloc/HsH/blob/main/WORKSPACES/COMMON/FACTORY_FLOOR_GEOMETRY_FIRST_GATE_2026-11-03.md).
 
+## SAT / H(s)H equation references | 30 December 2026
+
+**Compact reference pair:** [SAT / H(s)H Equation Reference](SAT_HSH_EQUATION_REFERENCE.txt) · [Equation Use Guide](SAT_HSH_EQUATION_USE_GUIDE.txt)
+
+The register is the dense equation lookup; the companion guide records the current geometric interpretation, symbol distinctions, and use boundaries. Mirrored in [HsH](https://github.com/Satobloc/HsH/blob/main/SAT_HSH_EQUATION_REFERENCE.txt) and [HsH Use Guide](https://github.com/Satobloc/HsH/blob/main/SAT_HSH_EQUATION_USE_GUIDE.txt). This is a reference surface, not a geometry-first admission or theory-status decision.
+
 ## Current research directive | 30 December 2026
 
 [**SAT/H(s)H time geometry — source-retrieval directive**](https://github.com/Satobloc/FACTORY_FLOOR/blob/main/SAT_TIME_GEOMETRY_RESEARCH_DIRECTIVE_2026-12-30.md)
