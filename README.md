@@ -12,6 +12,14 @@ The six legacy issues below are retained as historical mathematical/proof intake
 
 Full operational specification: [HsH Factory Floor Geometry-First Admission Gate](https://github.com/Satobloc/HsH/blob/main/WORKSPACES/COMMON/FACTORY_FLOOR_GEOMETRY_FIRST_GATE_2026-11-03.md).
 
+## Current research directive | 30 December 2026
+
+[**SAT/H(s)H time geometry — source-retrieval directive**](https://github.com/Satobloc/FACTORY_FLOOR/blob/main/SAT_TIME_GEOMETRY_RESEARCH_DIRECTIVE_2026-12-30.md)
+
+This records Nathan Direct's current instruction for reading the equations: treat the four dimensions as spatial; locate time first through radial light propagation and its forward push in w; track the approximately common xyz expansion versus the faster w expansion; and identify the inward angular deflection and w-lag of the timesheet around mass. In candidate Lagrangians, determine what T actually represents rather than assuming ordinary static string tension.
+
+**Routing/status:** source-retrieval and interpretation guidance for the WORKSHOP. It is not a geometric plot, hostile-reviewed dynamic model, completed derivation, or admission of a physical result, and it does not waive the geometry-first admission gate above.
+
 ## Formal-verification intake desk | 26 October 2026
 
 **This is an intake register, not a completed scientific showroom.** The issue descriptions below document bounded Lean mathematical checks and original-source evidence. They do not by themselves establish H(s)H physical models, new physics, measured predictions, theorem-scope completeness, or LIVE/WEBSITE publication. Preserve the original Factory Floor chain: **1 GLASS+HSH → 2 WORKSHOP → 3 LIVE → 4 ARTIFACTS → 5 WEBSITE**.
